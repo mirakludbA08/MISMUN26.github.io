@@ -209,7 +209,7 @@ window.MISMUN = {
       abbr: "GA4", name: "General Assembly Fourth Committee", focus: "Special Political and Decolonization",
       chairs: [{ role: "Head Chair", name: "Manha Khan", school: "OIS" }, { role: "Deputy Chair", name: "Abdullah Hassan Khan", school: "" }],
       issues: [
-        { title: "Examining the Role of International and Regional Cooperation in Prolonged Conflicts", report: "https://docs.google.com/document/d/1YLN6OFFBmlxwKby7fSVmmVTy1ZTrSgUHM_6gbVUAR8I/edit" },
+        { title: "Examining the Role of International and Regional Cooperation in Prolonged Conflicts", report: "assets/reports/ga4-issue-1-international-and-regional-cooperation.pdf" },
         { title: "Addressing the Impact of Terrorism and Armed Conflict on Self-Determination, Liberty and Civilian Security", report: "https://docs.google.com/document/d/1g0rmwKnEF8YYg5O93UOp5T-rSLKZAgNI--mMN_o6Lo4/edit" },
       ],
     },
